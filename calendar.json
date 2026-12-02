@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-12-01",
-    "ora": "20:00",
-    "partita": "Inter vs Genoa",
-    "home_team": "Inter",
-    "away_team": "Genoa",
-    "home_logo": "https://api.sofascore.app/api/v1/team/2697/image",
-    "away_logo": "https://api.sofascore.app/api/v1/team/2713/image",
-    "competizione": "Coppa Italia",
-    "servizio": "Mediaset",
-    "url": ""
-  },
-  {
     "data": "2026-12-05",
     "ora": "17:00",
     "partita": "Frosinone vs Inter",
