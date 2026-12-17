@@ -120,6 +120,18 @@
     "url": ""
   },
   {
+    "data": "2027-02-03",
+    "ora": "13:00",
+    "partita": "Inter vs Bologna",
+    "home_team": "Inter",
+    "away_team": "Bologna",
+    "home_logo": "https://api.sofascore.app/api/v1/team/2697/image",
+    "away_logo": "https://api.sofascore.app/api/v1/team/2685/image",
+    "competizione": "Coppa Italia",
+    "servizio": "Mediaset",
+    "url": ""
+  },
+  {
     "data": "2027-02-07",
     "ora": "13:00",
     "partita": "Inter vs Cagliari",
