@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-12-18",
-    "ora": "19:45",
-    "partita": "Lecce vs Inter",
-    "home_team": "Lecce",
-    "away_team": "Inter",
-    "home_logo": "https://api.sofascore.app/api/v1/team/2689/image",
-    "away_logo": "https://api.sofascore.app/api/v1/team/2697/image",
-    "competizione": "Serie A",
-    "servizio": "DAZN",
-    "url": ""
-  },
-  {
     "data": "2026-12-22",
     "ora": "20:00",
     "partita": "Inter vs Lazio",
